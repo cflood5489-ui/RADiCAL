@@ -1,6 +1,8 @@
 <img width="1430" height="865" alt="image" src="https://github.com/user-attachments/assets/28b9748e-d7c2-4204-9443-454dcabaf2d8" />
 
 
+
+
 **Module**
 
 29 LYSO plates × 1.5 mm and 28 W plates × 2.5 mm, alternating, LYSO first and last
