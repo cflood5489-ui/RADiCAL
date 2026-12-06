@@ -1,5 +1,5 @@
 # RADiCAL
-Geant4 simulations, research, data analysis, and work for the RADiCAL project at Coe College.
+Geant4 simulations, research, data analysis, and work for the RADiCAL project. Among other things :)
 
 **Table of Contents:**
 - simulations
